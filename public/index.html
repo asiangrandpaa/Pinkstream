@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PinkStream — P2P Torrent & Magnet Streamer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="brandHome">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Pink<span>Stream</span></span>
+      <span class="badge-4k">4K P2P</span>
+    </div>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" data-tab="stream">Stream</button>
+      <button class="nav-tab" data-tab="discover">Discover</button>
+      <button class="nav-tab" data-tab="addons">Add-ons</button>
+    </nav>
+
+    <div class="topbar-stats" id="globalStats">
+      <span class="stat-pill"><span class="dot"></span> <span id="globalTorrents">0</span> active</span>
+      <span class="stat-pill" id="globalSpeed">0.0 MB/s</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- STREAM TAB -->
+    <section id="tab-stream" class="tab-panel active">
+      <div class="hero-input-card">
+        <div class="input-row">
+          <input
+            type="text"
+            id="magnetInput"
+            placeholder="Paste magnet:?xt=urn:btih:... link here"
+            autocomplete="off"
+          />
+          <button id="streamBtn" class="btn-primary">Stream Now</button>
+          <label class="btn-secondary upload-label" for="torrentFileInput">
+            Upload .torrent
+            <input type="file" id="torrentFileInput" accept=".torrent" hidden />
+          </label>
+        </div>
+
+        <div id="dropZone" class="drop-zone">
+          <span>Drop a <strong>.torrent</strong> file anywhere here, or paste a magnet URI above.</span>
+        </div>
+
+        <div class="input-row" style="margin-top:12px; align-items:center;">
+          <select id="engineSelect" class="select-dark">
+            <option value="fastwater">Engine: Fastwater Cloud (1 Gbps)</option>
+            <option value="drive">Engine: Google Drive Cloud (Colab + 5 TB)</option>
+            <option value="local">Engine: Local P2P (aria2)</option>
+          </select>
+          <input
+            type="password"
+            id="fastwaterKeyInput"
+            placeholder="Paste Fastwater API key (ak_...) — Account → Developer"
+            autocomplete="off"
+            style="flex:1; min-width:220px; background:var(--bg); border:1px solid var(--border); color:var(--text); padding:10px 14px; border-radius:10px; font-size:0.9rem;"
+          />
+          <button id="saveFastwaterKeyBtn" class="btn-secondary">Save Key</button>
+          <button id="loadFastwaterFilesBtn" class="btn-ghost">My Fastwater Files</button>
+        </div>
+        <section id="drivePanel" hidden aria-label="Google Drive library">
+          <div class="input-row" style="margin-top:12px">
+            <input
+              type="text"
+              id="colabWorkerInput"
+              placeholder="Paste Cloud Worker URL (https://...)"
+              autocomplete="off"
+            />
+            <button id="saveColabWorkerBtn" class="btn-secondary">Save Worker</button>
+          </div>
+          <div class="input-row" style="margin-top:10px">
+            <label for="driveFile">Google Drive</label>
+            <select id="driveFile" class="select-dark" hidden></select>
+            <button id="playDrive" class="btn-primary" disabled>Play original</button>
+            <button id="refreshDrive" class="btn-ghost">Refresh</button>
+            <a class="btn-secondary" href="https://colab.research.google.com/" target="_blank" rel="noopener">Open Colab Downloader</a>
+          </div>
+          <p id="driveStatus" role="status" class="muted"></p>
+        </section>
+      </div>
+
+      <!-- Active Player Workspace -->
+      <div id="playerWorkspace" class="player-workspace hidden">
+        <div class="player-main">
+          <div class="video-shell">
+            <video id="videoPlayer" controls playsinline preload="metadata"></video>
+            <div id="playerOverlay" class="player-overlay hidden">
+              <div class="spinner"></div>
+              <p id="overlayText">Connecting to peers & buffering...</p>
+            </div>
+          </div>
+
+          <div class="player-meta-bar">
+            <div class="now-playing">
+              <h2 id="nowPlayingTitle">No file selected</h2>
+              <span id="qualityBadge" class="quality-badge hidden">4K</span>
+            </div>
+            <div class="player-actions">
+              <button id="copyStreamBtn" class="btn-ghost">Copy Stream URL</button>
+              <a id="openIinaBtn" class="btn-ghost" href="#">Open in IINA</a>
+              <a id="openVlcBtn" class="btn-ghost" href="#">Open in VLC</a>
+              <a id="downloadFileBtn" class="btn-secondary" href="#" download>Download</a>
+            </div>
+          </div>
+
+          <div class="telemetry-bar">
+            <div class="telemetry-item">
+              <span class="label">Download</span>
+              <span class="value pink" id="statDown">0.0 MB/s</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="label">Upload</span>
+              <span class="value" id="statUp">0.0 MB/s</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="label">Peers</span>
+              <span class="value" id="statPeers">0</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="label">Progress</span>
+              <span class="value" id="statProgress">0%</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="label">Size</span>
+              <span class="value" id="statSize">0 MB</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="files-sidebar">
+          <div class="sidebar-header">
+            <h3>Torrent Files</h3>
+            <button id="removeTorrentBtn" class="btn-danger-sm">Remove</button>
+          </div>
+          <ul id="fileList" class="file-list"></ul>
+        </aside>
+      </div>
+
+      <!-- Active Torrents List -->
+      <div id="activeTorrentsSection" class="active-torrents hidden">
+        <h3>Active Sessions</h3>
+        <div id="activeTorrentsGrid" class="sessions-grid"></div>
+      </div>
+    </section>
+
+    <!-- DISCOVER TAB -->
+    <section id="tab-discover" class="tab-panel">
+      <!-- Hero Billboard -->
+      <div id="heroBillboard" class="hero-billboard">
+        <div id="heroBg" class="hero-bg"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-content">
+          <div class="hero-meta-top">
+            <span id="heroTrendBadge" class="trend-badge"><span class="dot"></span> #1 Trending</span>
+            <span id="heroMetaLine" class="hero-meta-line">Loading...</span>
+          </div>
+          <div id="heroTitleWrap" class="hero-title-wrap">
+            <h1 id="heroTitle" class="hero-title">Discover</h1>
+          </div>
+          <p id="heroDesc" class="hero-desc">Loading trending movies and series...</p>
+          <div id="heroRatings" class="hero-ratings"></div>
+          <div class="hero-actions">
+            <button id="heroWatchBtn" class="btn-hero-primary">▶ Watch Now</button>
+            <button id="heroListBtn" class="btn-hero-secondary">+ My List</button>
+          </div>
+        </div>
+        <div id="heroDots" class="hero-dots"></div>
+      </div>
+
+      <!-- Filter & Search Bar -->
+      <div class="discover-controls">
+        <div class="filter-pills">
+          <button class="pill active" data-type="all">All</button>
+          <button class="pill" data-type="movie">Movies</button>
+          <button class="pill" data-type="series">TV Shows</button>
+          <select id="genreSelect" class="select-dark">
+            <option value="">All genres</option>
+          </select>
+          <select id="catalogSelect" class="select-dark"></select>
+        </div>
+        <div class="search-box">
+          <input type="text" id="discoverSearch" placeholder="Search movies & series..." />
+          <button id="discoverSearchBtn" class="btn-primary">Search</button>
+        </div>
+      </div>
+
+      <div id="discoverStatus" class="status-line hidden"></div>
+      <div id="discoverRows" class="discover-rows"></div>
+      <div id="discoverGrid" class="discover-grid hidden"></div>
+    </section>
+
+    <!-- ADD-ONS TAB -->
+    <section id="tab-addons" class="tab-panel">
+      <div class="addon-install-card">
+        <h2>Stremio Add-ons</h2>
+        <p class="muted">Paste any Stremio <code>manifest.json</code> / <code>stremio://</code> URL, or paste an <strong>RSS / Atom / JSON</strong> feed URL to auto-generate a Stremio JSON adapter.</p>
+        <div class="input-row">
+          <input
+            type="text"
+            id="addonUrlInput"
+            placeholder="https://example.com/manifest.json or feed.xml / feed.json"
+            autocomplete="off"
+          />
+          <button id="installAddonBtn" class="btn-primary">Install Add-on</button>
+        </div>
+      </div>
+
+      <div class="addon-install-card">
+        <h2>Custom Feed Add-on Builder</h2>
+        <p class="muted">Turn any standard <strong>RSS</strong>, <strong>Atom</strong>, or <strong>JSON</strong> media feed into a Stremio add-on with its own <code>manifest.json</code> link and Discover catalog.</p>
+        <div class="input-row">
+          <input type="text" id="customAddonName" placeholder="Add-on Name (e.g. Internet Archive)" autocomplete="off" />
+          <input type="text" id="customAddonFeedUrl" placeholder="https://example.com/feed.xml or feed.json" autocomplete="off" />
+          <select id="customAddonType" class="select-dark">
+            <option value="movie">Movies</option>
+            <option value="series">TV Shows</option>
+            <option value="channel">Channels / Other</option>
+          </select>
+          <button id="createCustomAddonBtn" class="btn-primary">Create & Install Add-on</button>
+        </div>
+      </div>
+
+      <div id="addonsList" class="addons-grid"></div>
+    </section>
+  </main>
+
+  <!-- DISCOVER DETAIL MODAL -->
+  <div id="metaModal" class="modal hidden">
+    <div class="modal-backdrop" id="closeModalBackdrop"></div>
+    <div class="modal-card premium-modal">
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+  <script src="/app.js"></script>
+  <script src="/drive.js"></script>
+</body>
+</html>

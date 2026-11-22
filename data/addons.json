@@ -1,0 +1,3153 @@
+[
+  {
+    "id": "com.linvo.cinemeta",
+    "name": "Cinemeta",
+    "version": "3.0.13",
+    "description": "Official Stremio catalog & metadata provider for movies and series.",
+    "manifestUrl": "https://v3-cinemeta.strem.io/manifest.json",
+    "baseUrl": "https://v3-cinemeta.strem.io",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta"
+    ],
+    "types": [
+      "movie",
+      "series"
+    ],
+    "catalogs": [
+      {
+        "type": "movie",
+        "id": "top",
+        "name": "Popular Movies"
+      },
+      {
+        "type": "series",
+        "id": "top",
+        "name": "Popular Series"
+      }
+    ]
+  },
+  {
+    "id": "com.stremio.torrentio.addon",
+    "name": "Torrentio",
+    "version": "0.0.15",
+    "description": "Provides torrent streams from scraped torrent providers. Currently supports YTS(+), EZTV(+), RARBG(+), 1337x(+), EXT(+), ThePirateBay(+), KickassTorrents(+), TorrentGalaxy(+), UIndex(+), Knaben(+), MagnetDL(+), HorribleSubs(+), NyaaSi(+), AnimeTosho(+), TokyoTosho(+), AniDex(+), nekoBT(+), Rutor(+), Rutracker(+), Comando(+), BluDV(+), MicoLeaoDublado(+), Torrent9(+), ilCorSaRoNeRo(+), MejorTorrent(+), Wolfmax4k(+), Cinecalidad(+), BestTorrents(+). To configure providers, RealDebrid/Premiumize/AllDebrid/DebridLink/EasyDebrid/Offcloud/TorBox/Put.io/HighWay support and other settings visit https://torrentio.strem.fun",
+    "logo": "https://torrentio.strem.fun/images/logo_v1.png",
+    "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+    "baseUrl": "https://torrentio.strem.fun",
+    "enabled": true,
+    "resources": [
+      "stream"
+    ],
+    "types": [
+      "movie",
+      "series",
+      "anime",
+      "other"
+    ],
+    "catalogs": []
+  },
+  {
+    "id": "app.fastwater.stremio",
+    "name": "Fastwater",
+    "version": "1.0.0",
+    "description": "Your Fastwater library: the movies and shows in your files.",
+    "logo": "https://fastwater.app/apple-touch-icon.png",
+    "manifestUrl": "https://fastwater.app/stremio/ak_JZDKZECQ5M2JAYTZK0C4BCEKPNDM7008/manifest.json",
+    "baseUrl": "https://fastwater.app/stremio/ak_JZDKZECQ5M2JAYTZK0C4BCEKPNDM7008",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "movie",
+      "series"
+    ],
+    "catalogs": [
+      {
+        "type": "movie",
+        "id": "fastwater-movies",
+        "name": "Fastwater movies",
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      },
+      {
+        "type": "series",
+        "id": "fastwater-shows",
+        "name": "Fastwater shows",
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.xprn.notorrent",
+    "name": "Xporn",
+    "version": "1.0.0",
+    "description": "+500K Videos | +50 Categories | Direct Streaming | Constantly Updated",
+    "logo": "https://cdn.buymeacoffee.com/uploads/profile_pictures/11996648/2026/11/11/073036_profile_picture.png@300w_0e.webp",
+    "manifestUrl": "https://xprn.notorrent2.workers.dev/manifest.json",
+    "baseUrl": "https://xprn.notorrent2.workers.dev",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "movie"
+    ],
+    "catalogs": [
+      {
+        "type": "movie",
+        "id": "ai",
+        "name": "AI",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "amateur",
+        "name": "Amateur",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "anal",
+        "name": "Anal",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "arab",
+        "name": "Arab",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "asmr",
+        "name": "ASMR",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "ass",
+        "name": "Ass",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "bbw",
+        "name": "BBW",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "bi",
+        "name": "Bi",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "big_ass",
+        "name": "Big Ass",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "big_cock",
+        "name": "Big Cock",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "big_dick",
+        "name": "Big Dick",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "big_tits",
+        "name": "Big Tits",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "black",
+        "name": "Black",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "blonde",
+        "name": "Blonde",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "blowjob",
+        "name": "Blowjob",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "brunette",
+        "name": "Brunette",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "cam_porn",
+        "name": "Cam Porn",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "casting",
+        "name": "Casting",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "cheating",
+        "name": "Cheating",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "chubby",
+        "name": "Chubby",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "compilation",
+        "name": "Compilation",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "creampie",
+        "name": "Creampie",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "cuckold",
+        "name": "Cuckold",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "cumshot",
+        "name": "Cumshot",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "deepthroat",
+        "name": "Deepthroat",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "femboy",
+        "name": "Femboy",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "femdom",
+        "name": "Femdom",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "fingering",
+        "name": "Fingering",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "fisting",
+        "name": "Fisting",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "fucked_up_family",
+        "name": "Fucked Up Family",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "gangbang",
+        "name": "Gangbang",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "gapes",
+        "name": "Gapes",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "gay",
+        "name": "Gay",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "goth",
+        "name": "Goth",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "hardcore",
+        "name": "Hardcore",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "indian",
+        "name": "Indian",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "interracial",
+        "name": "Interracial",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "latina",
+        "name": "Latina",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "lesbian",
+        "name": "Lesbian",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "lingerie",
+        "name": "Lingerie",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "mature",
+        "name": "Mature",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "milf",
+        "name": "Milf",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "missionary",
+        "name": "Missionary",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "oiled",
+        "name": "Oiled",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "orgasm",
+        "name": "Orgasm",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "pov",
+        "name": "POV",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "roblox",
+        "name": "Roblox",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "rough",
+        "name": "Rough",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "solo",
+        "name": "Solo",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "squirting",
+        "name": "Squirting",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "stepdaughter",
+        "name": "Stepdaughter",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "stockings",
+        "name": "Stockings",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "teacher",
+        "name": "Teacher",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "teen",
+        "name": "Teen",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "transsexual",
+        "name": "Transsexual",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "wife",
+        "name": "Wife",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "community.mindgeek.addon",
+    "name": "MindGeek",
+    "version": "1.6.5",
+    "description": "Enjoy Premium Adult Content.",
+    "logo": "https://wsrv.nl/?url=cdn.mindgeek.app/logo.png",
+    "manifestUrl": "https://www.mindgeek.app/manifest.json",
+    "baseUrl": "https://www.mindgeek.app",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "MindGeek",
+      "MindGeek Compact"
+    ],
+    "catalogs": [
+      {
+        "type": "MindGeek",
+        "id": "renew_subscription",
+        "name": "⚠️ Renew Subscription (Visit www.mindgeek.app)"
+      },
+      {
+        "type": "MindGeek Compact",
+        "id": "subscription_expired",
+        "name": "⚠️ Renew Subscription (Visit www.mindgeek.app)"
+      }
+    ]
+  },
+  {
+    "id": "community.pimpbunny.addon",
+    "name": "PimpBunny",
+    "version": "1.4.0",
+    "description": "Catalogs, categories, search and streams from pimpbunny.com",
+    "logo": "",
+    "manifestUrl": "https://pimpbunny-addon.onrender.com/manifest.json",
+    "baseUrl": "https://pimpbunny-addon.onrender.com",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "movie"
+    ],
+    "catalogs": [
+      {
+        "type": "movie",
+        "id": "pb_popular",
+        "name": "PimpBunny Popular",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "Anal",
+              "Asian",
+              "BBC",
+              "BDSM",
+              "Big Boobs",
+              "Big Beautiful Women",
+              "Bizarre",
+              "Blowjob",
+              "Bunnies",
+              "BWC",
+              "Cosplay",
+              "Deep Throat",
+              "Double Penetration",
+              "Exclusive",
+              "Feet",
+              "Fetish",
+              "Gang Bang",
+              "Latina",
+              "Lesbian",
+              "Masturbation",
+              "MILF",
+              "Outdoor",
+              "PAWG",
+              "Petite",
+              "Seduction",
+              "Sex",
+              "Striptease",
+              "Teen",
+              "Threesome",
+              "4K"
+            ],
+            "isRequired": false
+          },
+          {
+            "name": "search",
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "pb_newest",
+        "name": "PimpBunny Newest",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "Anal",
+              "Asian",
+              "BBC",
+              "BDSM",
+              "Big Boobs",
+              "Big Beautiful Women",
+              "Bizarre",
+              "Blowjob",
+              "Bunnies",
+              "BWC",
+              "Cosplay",
+              "Deep Throat",
+              "Double Penetration",
+              "Exclusive",
+              "Feet",
+              "Fetish",
+              "Gang Bang",
+              "Latina",
+              "Lesbian",
+              "Masturbation",
+              "MILF",
+              "Outdoor",
+              "PAWG",
+              "Petite",
+              "Seduction",
+              "Sex",
+              "Striptease",
+              "Teen",
+              "Threesome",
+              "4K"
+            ],
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "pb_top",
+        "name": "PimpBunny Top Rated",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "Anal",
+              "Asian",
+              "BBC",
+              "BDSM",
+              "Big Boobs",
+              "Big Beautiful Women",
+              "Bizarre",
+              "Blowjob",
+              "Bunnies",
+              "BWC",
+              "Cosplay",
+              "Deep Throat",
+              "Double Penetration",
+              "Exclusive",
+              "Feet",
+              "Fetish",
+              "Gang Bang",
+              "Latina",
+              "Lesbian",
+              "Masturbation",
+              "MILF",
+              "Outdoor",
+              "PAWG",
+              "Petite",
+              "Seduction",
+              "Sex",
+              "Striptease",
+              "Teen",
+              "Threesome",
+              "4K"
+            ],
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      },
+      {
+        "type": "movie",
+        "id": "pb_viewed",
+        "name": "PimpBunny Most Viewed",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "Anal",
+              "Asian",
+              "BBC",
+              "BDSM",
+              "Big Boobs",
+              "Big Beautiful Women",
+              "Bizarre",
+              "Blowjob",
+              "Bunnies",
+              "BWC",
+              "Cosplay",
+              "Deep Throat",
+              "Double Penetration",
+              "Exclusive",
+              "Feet",
+              "Fetish",
+              "Gang Bang",
+              "Latina",
+              "Lesbian",
+              "Masturbation",
+              "MILF",
+              "Outdoor",
+              "PAWG",
+              "Petite",
+              "Seduction",
+              "Sex",
+              "Striptease",
+              "Teen",
+              "Threesome",
+              "4K"
+            ],
+            "isRequired": false
+          },
+          {
+            "name": "skip",
+            "isRequired": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comet.elfhosted.com",
+    "name": "Comet | ElfHosted",
+    "version": "2.0.0",
+    "description": "Stremio's fastest torrent/debrid search add-on.",
+    "logo": "https://raw.githubusercontent.com/g0ldyy/comet/refs/heads/main/comet/assets/icon.png",
+    "manifestUrl": "https://comet.elfhosted.com/manifest.json",
+    "baseUrl": "https://comet.elfhosted.com",
+    "enabled": true,
+    "resources": [
+      "stream"
+    ],
+    "types": [
+      "movie",
+      "series",
+      "anime",
+      "other"
+    ],
+    "catalogs": []
+  },
+  {
+    "id": "org.adult.stremio.addon",
+    "name": "Adult Stremio Addon",
+    "version": "4.2.0",
+    "description": "Adult content with a ton of customization, and enhanced metadata (posters, scene info, performers, etc). Supports Real-Debrid and TorBox streaming. Click CONFIGURE before installing to add tokens and customize your catalogs.",
+    "logo": "https://asa.00696900.xyz/icon-512.png",
+    "manifestUrl": "https://asa.00696900.xyz/manifest.json",
+    "baseUrl": "https://asa.00696900.xyz",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "porn"
+    ],
+    "catalogs": [
+      {
+        "id": "recent",
+        "type": "porn",
+        "name": "Recent",
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ]
+      },
+      {
+        "id": "studio",
+        "type": "porn",
+        "name": "Studio",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Adult Prime",
+              "Adult Time",
+              "Anal Vids",
+              "ARX Bucks",
+              "ATKingdom",
+              "Aziani",
+              "Bang Bros",
+              "Blowpass",
+              "Dogfart Network",
+              "ExploitedX Network",
+              "FakeHub",
+              "Filthy Kings",
+              "Fuck You Cash",
+              "Full Porn Network",
+              "Gamma Enterprises",
+              "It's POV",
+              "Kelly Madison Media",
+              "Kink",
+              "MetArt",
+              "Mile High Media",
+              "Naughty America",
+              "Nookies",
+              "Nubiles",
+              "Porn CZ",
+              "Puffy Network",
+              "RHS Photography",
+              "SexyHub",
+              "Stepped Up",
+              "Team Skeet",
+              "Top Web Models",
+              "VIP 4K",
+              "Vixen Media Group",
+              "XEmpire",
+              "Radical Entertainment",
+              "1111Customs",
+              "5K Porn",
+              "Abby Winters",
+              "All Girl Massage",
+              "All Over 30",
+              "ALS Angels",
+              "ALS Scan",
+              "Anal Mom",
+              "Anal Only",
+              "Anilos",
+              "Ass Parade",
+              "Asshole Fever",
+              "ATK Exotics",
+              "ATK Galleria",
+              "ATK Girlfriends",
+              "ATK Hairy",
+              "Aunt Judys",
+              "Aunt Judys XXX",
+              "Backdoor POV",
+              "Backroom Casting Couch",
+              "Bang Bus",
+              "BANG!",
+              "BangBros 18",
+              "BBC Pie",
+              "BBC Surprise",
+              "Beauty and the Senior",
+              "Beauty Angels",
+              "Big Gulp Girls",
+              "Big Tit Cream Pie",
+              "Big Tits Round Asses",
+              "BJ Raw",
+              "Blacked",
+              "Blacked Raw",
+              "Blacks On Blondes",
+              "Brand New Amateurs",
+              "Brat Tamer",
+              "Bratty MILF",
+              "Bratty Sis",
+              "Brazzers Exxtra",
+              "Breeding Material",
+              "Broken Sluts",
+              "Casting Couch X",
+              "Casting Couch-HD",
+              "Club Sweethearts",
+              "Club Tug",
+              "Creampie Angels",
+              "Cuck Hunter",
+              "Cuckold Sessions",
+              "Cum Perfection",
+              "Czech Sex Casting",
+              "CzechBoobs",
+              "Dad Crush",
+              "Dane Jones",
+              "Daughter JOI",
+              "Daughter Swap",
+              "Debt 4K",
+              "Deep Lush",
+              "Deeper",
+              "Deepthroat Sirens",
+              "Device Bondage",
+              "Devil's Film",
+              "DFXtra Originals",
+              "Digital Playground",
+              "Dirty Auditions",
+              "Dirty Wives Club",
+              "Dorcel Club",
+              "Dungeon Sex",
+              "Elegant Raw",
+              "Erotica X",
+              "Eternal Desire",
+              "Everything Butt",
+              "Evil Angel",
+              "Exotic 4K",
+              "Exxxtra Small",
+              "Fake Taxi",
+              "FakeHub Originals",
+              "Family Strokes",
+              "FemJoy",
+              "Filthy Taboo",
+              "Fitness Rooms",
+              "Freak Mob Media",
+              "Freeuse Fantasy",
+              "Frolic Me",
+              "FTV Girls",
+              "FTV Milfs",
+              "Fuck Studies",
+              "Gangbang Creampie",
+              "GirlCum",
+              "Girls Out West",
+              "Girlsway",
+              "Gloryhole Secrets",
+              "Good Morning Sex",
+              "Got Filled",
+              "Got Mylf",
+              "GrandMams",
+              "GrandParentsX",
+              "Hard X",
+              "Hardwerk",
+              "Hegre",
+              "Hijab Hookup",
+              "Hijab Mylfs",
+              "Hollandsche Passie",
+              "HomeGrownEurope",
+              "Hookup Hotshot",
+              "Hot MILFs Fuck",
+              "How Women Orgasm",
+              "Hunt 4K",
+              "Hussie Pass",
+              "ILovePOV",
+              "Immoral Live",
+              "Inserted",
+              "Interracial Vision",
+              "IntimatePOV",
+              "Jay's POV",
+              "Jesse Loads Monster Facials",
+              "JOI Babes",
+              "Lady Lyne",
+              "Lady Voyeurs",
+              "Lara's Playground",
+              "Legal Porno",
+              "Lesbian Summer",
+              "Let's Post It",
+              "Love Her Feet",
+              "Lubed",
+              "ManyVids",
+              "Mature 4K",
+              "Mature NL",
+              "MetArtX",
+              "MILF AF",
+              "MILFY",
+              "Mom Drips",
+              "Mom is Horny",
+              "Mom Wants Creampie",
+              "Mom Wants To Breed",
+              "Mommy's Boy",
+              "Mommy's Girl",
+              "Moms Teach Sex",
+              "Monsters Of Cock",
+              "More POV",
+              "Mr Lucky POV",
+              "Mucha Sexo",
+              "My Dirty Maid",
+              "My Family Pies",
+              "My First Sex Teacher",
+              "My Friend's Hot Mom",
+              "My Life In Miami",
+              "MYLF Seeker",
+              "Naughty Athletics",
+              "Naughty Office",
+              "Nebraska Coeds",
+              "Net Girl",
+              "New Sensations",
+              "NF Busty",
+              "Nookies Originals",
+              "Nubile Films",
+              "Nympho",
+              "OfficePOV",
+              "Only Teen Blowjobs",
+              "OnlyTarts",
+              "Oops Family",
+              "Pascals Sub Sluts",
+              "Passion HD",
+              "Perfect 18",
+              "Perv Mom",
+              "Perv Therapy",
+              "Petite POV",
+              "Petite18",
+              "Playboy Plus",
+              "PlumperPass",
+              "Porn Dude Casting",
+              "Porn Fidelity",
+              "Porn Force",
+              "Porn Mega Load",
+              "Porn World",
+              "PornPlus",
+              "Pornstar Wife",
+              "POV Masters",
+              "POV Perv",
+              "POVD",
+              "primemature",
+              "Private",
+              "Private Society",
+              "Pure CFNM",
+              "Pure Taboo",
+              "PurgatoryX",
+              "Pussy Patrol",
+              "Reality Junkies",
+              "Ricky's Room",
+              "RK Prime",
+              "S3xus",
+              "Salsa XXX",
+              "See Him Fuck",
+              "Sex and Submission",
+              "SexArt",
+              "SexMex",
+              "Shady Spa",
+              "Shame 4K",
+              "She Seduced Me",
+              "She's Breeding Material",
+              "Shoplyfter",
+              "ShowerX",
+              "Sin DeLuxe",
+              "Sinful XXX",
+              "Sis Loves Me",
+              "Sis Swap",
+              "Spank Monster",
+              "Step Siblings",
+              "Step Siblings Caught",
+              "Strap Lez",
+              "Swallowed",
+              "Sweet FemDom",
+              "Sweet Sinner",
+              "Sweetheart Video",
+              "Taboo Heat",
+              "Teen From Bohemia",
+              "Thai Girls Wild",
+              "The Life Erotic",
+              "The White Boxxx",
+              "Throated",
+              "Thundercock",
+              "Tiny 4K",
+              "Tonight's Girlfriend",
+              "Touch My Wife",
+              "Tushy",
+              "Tushy Raw",
+              "Vicky at Home",
+              "VIPissy",
+              "Viv Thomas",
+              "Vixen",
+              "Watch 4 Beauty",
+              "Wet and Pissy",
+              "Wet and Puffy",
+              "Whipped Ass",
+              "Wifey",
+              "Wifey's World",
+              "Will Tile XXX",
+              "Wow Girls",
+              "Girlfriends Films",
+              "Web Young",
+              "Lesbea",
+              "Other"
+            ],
+            "isRequired": true
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      },
+      {
+        "id": "tag",
+        "type": "porn",
+        "name": "Tag",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Blowjob",
+              "Anal",
+              "Threesome",
+              "Lesbian",
+              "MILF",
+              "Creampie",
+              "Cumshot",
+              "Facial",
+              "Hardcore",
+              "Masturbation",
+              "Squirting",
+              "Big Tits",
+              "Big Ass",
+              "Deepthroat",
+              "POV",
+              "Doggystyle",
+              "Missionary",
+              "Cowgirl",
+              "Riding",
+              "Cunnilingus",
+              "Rimjob",
+              "Double Penetration",
+              "Gangbang",
+              "Orgy",
+              "FFM",
+              "MMF",
+              "Interracial",
+              "Amateur",
+              "Teen",
+              "Mature",
+              "College",
+              "Outdoor",
+              "Public",
+              "Office",
+              "Shower",
+              "Kitchen",
+              "Casting",
+              "Audition",
+              "Interview",
+              "Lingerie",
+              "Stockings",
+              "High Heels",
+              "Uniform",
+              "Cosplay",
+              "Massage",
+              "Oil",
+              "Toys",
+              "Vibrator",
+              "Dildo",
+              "Strapon",
+              "BDSM",
+              "Bondage",
+              "Spanking",
+              "Domination",
+              "Submission",
+              "Roleplay",
+              "Taboo",
+              "Fantasy",
+              "Romantic",
+              "Solo",
+              "Softcore",
+              "Glamour",
+              "Blonde",
+              "Brunette",
+              "Redhead",
+              "Asian",
+              "Latina",
+              "Ebony",
+              "Busty",
+              "Natural Tits",
+              "Small Tits",
+              "Petite",
+              "BBW",
+              "Tattoo",
+              "Piercing",
+              "Stepmom",
+              "Stepdaughter",
+              "Stepsister",
+              "Stepbrother",
+              "Boss",
+              "Teacher",
+              "Doctor",
+              "Nurse",
+              "Reality",
+              "Hidden Camera",
+              "Voyeur",
+              "Swallow",
+              "Gokkun",
+              "Cum In Mouth",
+              "Handjob",
+              "Footjob",
+              "Titfuck",
+              "Fisting",
+              "Fingering",
+              "Close Up",
+              "Slow Motion",
+              "HD",
+              "4K",
+              "Virtual Reality"
+            ],
+            "isRequired": true
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "type": "porn",
+        "name": "Quality",
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "1080p",
+              "720p",
+              "2160p"
+            ],
+            "isRequired": true
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      },
+      {
+        "id": "search",
+        "type": "porn",
+        "name": "Search",
+        "extra": [
+          {
+            "name": "search",
+            "isRequired": true
+          },
+          {
+            "name": "skip"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.stremio.tpbporn.g1",
+    "name": "TPB 4K Porn (1/3)",
+    "version": "1.9.483",
+    "description": "The ultimate porn paradise for Stremio and Nuvio: P2P torrents from 12+ indexers, 75+ tube sites, Stripchat and Chaturbate live cams, megapacks, and Usenet search, in 4K, HD, and VR. Browse Straight, Lesbian, Gay, Trans, Asian, Hentai, Indian, and more, with TPDB, StashDB, JavStash, and MAL-Hentai metadata, AI titles, and custom tag categories. Streams via 15 debrid providers with P2P fallback and an optional MediaFlow proxy. Sign in to sync favourites. Install with zero configuration or tune every source in 131 languages. Join the Discord to request sites, megapacks, and features. Always free and self-hostable.",
+    "logo": "https://tpb-adult-addon.click/icon.svg",
+    "manifestUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsieWVzcG9ybiIsInBpbXBidW5ueSIsImtvcmVhbmJqIiwieGhhbXN0ZXIiLCJoZHBvcm5nZyIsInBvcm50cmV4IiwiZnJlc2hwb3JubyIsIm5lcG9ybiIsInBvcm4wMCIsImVwb3JuZXIiLCJ4dmlkZW9zIiwieG54eCIsInBvcm5taWtlIiwic3h5bGFuZCIsInlvdXBlcnYiLCJzdXBlcnBvcm4iLCJmdWxsdmlkZW9zcG9ybiIsInBvcm5odWIiLCJob3JueWZhcCIsInNldmVyZXBvcm4iLCJzaGFyZWFueW51ZGVzIiwieHhicml0cyIsIjNtb3ZzIiwiYmluZ2F0byIsInllc3Bvcm5wbGVhc2V4eHgiLCJ4bmFsZ2FzIiwibmFvY29udG8iLCJrYW1hYmFiYSIsImhkcG9ybmVyIiwieGZhbnRhenkiLCJpbmNlc3RmbGl4IiwibW90aGVybGVzc3MiLCJtaWxmbnV0IiwiamF2dGlmdWwiLCJuZXRmYXB4IiwicGFyYWRpc2VoaWxsIiwieG1vdmllc2ZvcnlvdSIsInNleHZpZGh1YiIsImJyYXp6cHciLCJrb3JlYW5wb3JubW92aWUiLCJwbXZoYXZlbiIsImhvZXN0dWJleHgiLCJ3aG9yZXNodWIiLCJocXBvcm5lciJdLCJ0cGRiQ2F0ZWdvcmllcyI6W10sInN0YXNoZGJDYXRlZ29yaWVzIjpbXSwiZ3JvdXAiOjEsImdyb3VwVG90YWwiOjMsImluc3RhbGxTb3VyY2VzIjpbInllc3Bvcm4iLCJwaW1wYnVubnkiLCJrb3JlYW5iaiIsInhoYW1zdGVyIiwiaGRwb3JuZ2ciLCJwb3JudHJleCIsImZyZXNocG9ybm8iLCJuZXBvcm4iLCJwb3JuMDAiLCJlcG9ybmVyIiwieHZpZGVvcyIsInhueHgiLCJwb3JubWlrZSIsInN4eWxhbmQiLCJ5b3VwZXJ2Iiwic3VwZXJwb3JuIiwiZnVsbHZpZGVvc3Bvcm4iLCJwb3JuaHViIiwiaG9ybnlmYXAiLCJzZXZlcmVwb3JuIiwic2hhcmVhbnludWRlcyIsInh4YnJpdHMiLCIzbW92cyIsImJpbmdhdG8iLCJ5ZXNwb3JucGxlYXNleHh4IiwieG5hbGdhcyIsIm5hb2NvbnRvIiwia2FtYWJhYmEiLCJoZHBvcm5lciIsInhmYW50YXp5IiwiaW5jZXN0ZmxpeCIsIm1vdGhlcmxlc3NzIiwibWlsZm51dCIsImphdnRpZnVsIiwibmV0ZmFweCIsInBhcmFkaXNlaGlsbCIsInhtb3ZpZXNmb3J5b3UiLCJzZXh2aWRodWIiLCJicmF6enB3Iiwia29yZWFucG9ybm1vdmllIiwicG12aGF2ZW4iLCJob2VzdHViZXh4Iiwid2hvcmVzaHViIiwiaHFwb3JuZXIiLCJwb3JucmlwcyIsInBpcmF0ZWJheSIsInN1a2ViZWkiLCJwamF2IiwibWFua28iLCJ0NjZ5IiwiOTh0YW5nIiwic3RyaXBjaGF0IiwiY2hhdHVyYmF0ZSIsIm1lZ2FwYWNrcyIsImN1cmF0ZWR4Il19/manifest.json",
+    "baseUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsieWVzcG9ybiIsInBpbXBidW5ueSIsImtvcmVhbmJqIiwieGhhbXN0ZXIiLCJoZHBvcm5nZyIsInBvcm50cmV4IiwiZnJlc2hwb3JubyIsIm5lcG9ybiIsInBvcm4wMCIsImVwb3JuZXIiLCJ4dmlkZW9zIiwieG54eCIsInBvcm5taWtlIiwic3h5bGFuZCIsInlvdXBlcnYiLCJzdXBlcnBvcm4iLCJmdWxsdmlkZW9zcG9ybiIsInBvcm5odWIiLCJob3JueWZhcCIsInNldmVyZXBvcm4iLCJzaGFyZWFueW51ZGVzIiwieHhicml0cyIsIjNtb3ZzIiwiYmluZ2F0byIsInllc3Bvcm5wbGVhc2V4eHgiLCJ4bmFsZ2FzIiwibmFvY29udG8iLCJrYW1hYmFiYSIsImhkcG9ybmVyIiwieGZhbnRhenkiLCJpbmNlc3RmbGl4IiwibW90aGVybGVzc3MiLCJtaWxmbnV0IiwiamF2dGlmdWwiLCJuZXRmYXB4IiwicGFyYWRpc2VoaWxsIiwieG1vdmllc2ZvcnlvdSIsInNleHZpZGh1YiIsImJyYXp6cHciLCJrb3JlYW5wb3JubW92aWUiLCJwbXZoYXZlbiIsImhvZXN0dWJleHgiLCJ3aG9yZXNodWIiLCJocXBvcm5lciJdLCJ0cGRiQ2F0ZWdvcmllcyI6W10sInN0YXNoZGJDYXRlZ29yaWVzIjpbXSwiZ3JvdXAiOjEsImdyb3VwVG90YWwiOjMsImluc3RhbGxTb3VyY2VzIjpbInllc3Bvcm4iLCJwaW1wYnVubnkiLCJrb3JlYW5iaiIsInhoYW1zdGVyIiwiaGRwb3JuZ2ciLCJwb3JudHJleCIsImZyZXNocG9ybm8iLCJuZXBvcm4iLCJwb3JuMDAiLCJlcG9ybmVyIiwieHZpZGVvcyIsInhueHgiLCJwb3JubWlrZSIsInN4eWxhbmQiLCJ5b3VwZXJ2Iiwic3VwZXJwb3JuIiwiZnVsbHZpZGVvc3Bvcm4iLCJwb3JuaHViIiwiaG9ybnlmYXAiLCJzZXZlcmVwb3JuIiwic2hhcmVhbnludWRlcyIsInh4YnJpdHMiLCIzbW92cyIsImJpbmdhdG8iLCJ5ZXNwb3JucGxlYXNleHh4IiwieG5hbGdhcyIsIm5hb2NvbnRvIiwia2FtYWJhYmEiLCJoZHBvcm5lciIsInhmYW50YXp5IiwiaW5jZXN0ZmxpeCIsIm1vdGhlcmxlc3NzIiwibWlsZm51dCIsImphdnRpZnVsIiwibmV0ZmFweCIsInBhcmFkaXNlaGlsbCIsInhtb3ZpZXNmb3J5b3UiLCJzZXh2aWRodWIiLCJicmF6enB3Iiwia29yZWFucG9ybm1vdmllIiwicG12aGF2ZW4iLCJob2VzdHViZXh4Iiwid2hvcmVzaHViIiwiaHFwb3JuZXIiLCJwb3JucmlwcyIsInBpcmF0ZWJheSIsInN1a2ViZWkiLCJwamF2IiwibWFua28iLCJ0NjZ5IiwiOTh0YW5nIiwic3RyaXBjaGF0IiwiY2hhdHVyYmF0ZSIsIm1lZ2FwYWNrcyIsImN1cmF0ZWR4Il19",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream",
+      "subtitles"
+    ],
+    "types": [
+      "Porn",
+      "Tube",
+      "Asian",
+      "Hentai",
+      "series"
+    ],
+    "catalogs": [
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "search",
+        "name": "Search",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_acts",
+        "name": "Acts",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_amateur",
+        "name": "Amateur",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_anal",
+        "name": "Anal",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_asian",
+        "name": "Asian",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_bigtits",
+        "name": "Big Tits",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_bodytype",
+        "name": "Body Type",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_censored",
+        "name": "Censored",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_character",
+        "name": "Character",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_clothes",
+        "name": "Clothes",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_creampie",
+        "name": "Creampie",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_ebony",
+        "name": "Ebony",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Javtiful"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_jav_top",
+        "name": "JAV - Most Viewed",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Javtiful"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_jav",
+        "name": "JAV - Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Javtiful"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_jav_trending_week",
+        "name": "JAV - Trending Week",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_lesbians",
+        "name": "Lesbians",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_location",
+        "name": "Location",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "mal_search",
+        "name": "MAL · Search",
+        "type": "Hentai"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_milf",
+        "name": "MILF",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_others",
+        "name": "Others",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pfm_all",
+        "name": "Performers - Filmography",
+        "type": "series"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_plays",
+        "name": "Plays",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_reducingmosaic",
+        "name": "Reducing Mosaic",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "std_all",
+        "name": "Studios - Filmography",
+        "type": "series"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_teens",
+        "name": "Teens",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_theme",
+        "name": "Theme",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Eporner"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_rated",
+        "name": "Tubes - Highest Rated",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "HQporner",
+              "HDPorn",
+              "PornTrex",
+              "FreshPorno",
+              "Neporn",
+              "Porn00",
+              "Eporner",
+              "Xvideos",
+              "Xnxx",
+              "PornMike",
+              "Javtiful",
+              "Netfapx",
+              "SexVidHub",
+              "PMVHaven",
+              "BrazzPW",
+              "YouPerv",
+              "SuperPorn",
+              "FullVideosPorn",
+              "Pornhub",
+              "HornyFap",
+              "SeverePorn",
+              "ShareAnyNudes",
+              "XXBrits",
+              "Bingato",
+              "XFantazy",
+              "WhoresHub",
+              "Kamababa",
+              "HDPorner",
+              "IncestFlix",
+              "Motherlesss",
+              "MilfNut",
+              "KoreanPornMovie"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_longest",
+        "name": "Tubes - Longest",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Eporner",
+              "Javtiful",
+              "PMVHaven",
+              "SuperPorn",
+              "HornyFap",
+              "ShareAnyNudes",
+              "XFantazy",
+              "WhoresHub"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_top",
+        "name": "Tubes - Most Viewed",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "YesPorn",
+              "PimpBunny",
+              "Korean BJ",
+              "xHamster",
+              "HQporner",
+              "HDPorn",
+              "PornTrex",
+              "FreshPorno",
+              "Neporn",
+              "Porn00",
+              "Eporner",
+              "Xvideos",
+              "Xnxx",
+              "PornMike",
+              "Javtiful",
+              "Netfapx",
+              "ParadiseHill",
+              "XMoviesForYou",
+              "SexVidHub",
+              "PMVHaven",
+              "BrazzPW",
+              "Sxyland",
+              "YouPerv",
+              "SuperPorn",
+              "FullVideosPorn",
+              "Pornhub",
+              "HornyFap",
+              "SeverePorn",
+              "ShareAnyNudes",
+              "XXBrits",
+              "3Movs",
+              "Bingato",
+              "YesPornPleaseXXX",
+              "XFantazy",
+              "WhoresHub",
+              "XNalgas",
+              "Naoconto",
+              "Kamababa",
+              "HDPorner",
+              "IncestFlix",
+              "Motherlesss",
+              "MilfNut",
+              "KoreanPornMovie",
+              "HoeStubexx"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_recent",
+        "name": "Tubes - Recent",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_search",
+        "name": "Tubes - Search",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "genre",
+            "options": [
+              "All",
+              "Big tits",
+              "Anal",
+              "Big Ass",
+              "Threesome",
+              "MILF",
+              "Asian",
+              "Blowjob",
+              "Creampie",
+              "Blonde",
+              "Brunette",
+              "Handjob",
+              "Lesbian",
+              "POV",
+              "Masturbation",
+              "Latina",
+              "amateur",
+              "Cumshot",
+              "Small tits",
+              "Interracial",
+              "Teen",
+              "Deep Throat",
+              "Facial",
+              "Hardcore",
+              "Lingerie",
+              "Cowgirl",
+              "Doggy Style",
+              "redhead",
+              "BBC",
+              "Fingering",
+              "Gangbang",
+              "pussy licking",
+              "Big Dick",
+              "Ebony",
+              "Missionary",
+              "Petite",
+              "stockings",
+              "Big Boobs",
+              "Cum In Mouth",
+              "Step sister",
+              "Stepmom",
+              "BBW",
+              "Babe",
+              "Big Cock",
+              "Cheating",
+              "Fetish"
+            ]
+          },
+          {
+            "name": "site",
+            "options": [
+              "All",
+              "YesPorn",
+              "PimpBunny",
+              "Korean BJ",
+              "xHamster",
+              "HQporner",
+              "HDPorn",
+              "PornTrex",
+              "FreshPorno",
+              "Neporn",
+              "Porn00",
+              "Eporner",
+              "Xvideos",
+              "Xnxx",
+              "PornMike",
+              "Javtiful",
+              "Netfapx",
+              "ParadiseHill",
+              "XMoviesForYou",
+              "SexVidHub",
+              "PMVHaven",
+              "BrazzPW",
+              "Sxyland",
+              "YouPerv",
+              "SuperPorn",
+              "FullVideosPorn",
+              "Pornhub",
+              "HornyFap",
+              "SeverePorn",
+              "ShareAnyNudes",
+              "XXBrits",
+              "3Movs",
+              "Bingato",
+              "YesPornPleaseXXX",
+              "XFantazy",
+              "WhoresHub",
+              "XNalgas",
+              "Naoconto",
+              "Kamababa",
+              "HDPorner",
+              "IncestFlix",
+              "Motherlesss",
+              "MilfNut",
+              "KoreanPornMovie",
+              "HoeStubexx"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_tag",
+        "name": "Tubes - Tag",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "genre",
+            "options": [
+              "All",
+              "Eporner",
+              "Javtiful",
+              "PMVHaven",
+              "SuperPorn",
+              "HornyFap",
+              "ShareAnyNudes",
+              "XFantazy",
+              "WhoresHub"
+            ]
+          },
+          {
+            "name": "window",
+            "options": [
+              "Today",
+              "Week",
+              "Month"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_trending_week",
+        "name": "Tubes - Trending",
+        "type": "Tube"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tbl_uncensored",
+        "name": "Uncensored",
+        "type": "Tube"
+      }
+    ]
+  },
+  {
+    "id": "com.stremio.tpbporn.g2",
+    "name": "TPB 4K Porn (2/3)",
+    "version": "1.9.483",
+    "description": "The ultimate porn paradise for Stremio and Nuvio: P2P torrents from 12+ indexers, 75+ tube sites, Stripchat and Chaturbate live cams, megapacks, and Usenet search, in 4K, HD, and VR. Browse Straight, Lesbian, Gay, Trans, Asian, Hentai, Indian, and more, with TPDB, StashDB, JavStash, and MAL-Hentai metadata, AI titles, and custom tag categories. Streams via 15 debrid providers with P2P fallback and an optional MediaFlow proxy. Sign in to sync favourites. Install with zero configuration or tune every source in 131 languages. Join the Discord to request sites, megapacks, and features. Always free and self-hostable.",
+    "logo": "https://tpb-adult-addon.click/icon.svg",
+    "manifestUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsicG9ybnJpcHMiXSwidHBkYkNhdGVnb3JpZXMiOltdLCJzdGFzaGRiQ2F0ZWdvcmllcyI6W10sImdyb3VwIjoyLCJncm91cFRvdGFsIjozfQ/manifest.json",
+    "baseUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsicG9ybnJpcHMiXSwidHBkYkNhdGVnb3JpZXMiOltdLCJzdGFzaGRiQ2F0ZWdvcmllcyI6W10sImdyb3VwIjoyLCJncm91cFRvdGFsIjozfQ",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta"
+    ],
+    "types": [
+      "Porn"
+    ],
+    "catalogs": [
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tpdb_search",
+        "name": "ThePornDB - Search",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pr_recent",
+        "name": "PornRips - Recent",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pr_search",
+        "name": "PornRips - Search",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "genre",
+            "options": [
+              "All",
+              "Adult Prime",
+              "Adult Time",
+              "Anal Vids",
+              "Aziani",
+              "Filthy Kings",
+              "It's POV",
+              "MetArt",
+              "Naughty America",
+              "Nubiles",
+              "Top Web Models",
+              "1111Customs",
+              "5K Porn",
+              "Abby Winters",
+              "All Girl Massage",
+              "All Over 30",
+              "ALS Angels",
+              "ALS Scan",
+              "AltErotic",
+              "Anal Mom",
+              "Anal Only",
+              "Anilos",
+              "Ass Parade",
+              "Asshole Fever",
+              "ATK Exotics",
+              "ATK Galleria",
+              "ATK Girlfriends",
+              "ATK Hairy",
+              "Aunt Judys",
+              "Aunt Judys XXX",
+              "Backdoor POV",
+              "Backroom Casting Couch",
+              "Bang Bus",
+              "BANG!",
+              "BangBros 18",
+              "BBC Pie",
+              "BBC Surprise",
+              "Beauty and the Senior",
+              "Beauty Angels",
+              "BellesaHouse",
+              "Big Gulp Girls",
+              "Big Tit Cream Pie",
+              "Big Tits Round Asses",
+              "BJ Raw",
+              "Blacked",
+              "Blacked Raw",
+              "Blacks On Blondes",
+              "Brand New Amateurs",
+              "Brat Tamer",
+              "Bratty MILF",
+              "Bratty Sis",
+              "Brazzers Exxtra",
+              "Breeding Material",
+              "Broken Sluts",
+              "BrokenLatinaWhores",
+              "Casting Couch X",
+              "Casting Couch-HD",
+              "CherryPimps",
+              "Club Sweethearts",
+              "Club Tug",
+              "Cosmid",
+              "Creampie Angels",
+              "Cuck Hunter",
+              "Cuckold Sessions",
+              "Cum Perfection",
+              "Czech Sex Casting",
+              "CzechBoobs",
+              "Dad Crush",
+              "Dane Jones",
+              "Daughter JOI",
+              "Daughter Swap",
+              "Debt 4K",
+              "Deep Lush",
+              "Deeper",
+              "Deepthroat Sirens",
+              "Device Bondage",
+              "Devil's Film",
+              "DFXtra Originals",
+              "Digital Playground",
+              "Dirty Auditions",
+              "Dirty Wives Club",
+              "Dorcel Club",
+              "Dungeon Sex",
+              "Elegant Raw",
+              "ElegantAngel",
+              "Erotica X",
+              "Eternal Desire",
+              "Everything Butt",
+              "Evil Angel",
+              "Exotic 4K",
+              "ExploitedCollegeGirls",
+              "Exxxtra Small",
+              "Fake Taxi",
+              "FakeHub Originals",
+              "Family Strokes",
+              "FamilyTherapyXXX",
+              "FemJoy",
+              "Filthy Taboo",
+              "Fitness Rooms",
+              "Freak Mob Media",
+              "Freeuse Fantasy",
+              "Frolic Me",
+              "FTV Girls",
+              "FTV Milfs",
+              "Fuck Studies",
+              "Gangbang Creampie",
+              "Gender X",
+              "GirlCum",
+              "GirlfriendsFilms",
+              "Girls Out West",
+              "Girlsway",
+              "Gloryhole Secrets",
+              "Good Morning Sex",
+              "Got Filled",
+              "Got Mylf",
+              "GrandMams",
+              "GrandParentsX",
+              "HandsOnHardcore",
+              "Hard X",
+              "Hardwerk",
+              "Hegre",
+              "Hijab Hookup",
+              "Hijab Mylfs",
+              "Hollandsche Passie",
+              "HomeGrownEurope",
+              "Hookup Hotshot",
+              "HornyDreamBabeZ",
+              "Hot MILFs Fuck",
+              "How Women Orgasm",
+              "Hunt 4K",
+              "Hussie Pass",
+              "Hustler",
+              "ILovePOV",
+              "Immoral Live",
+              "Inserted",
+              "Interracial Vision",
+              "InTheCrack",
+              "IntimatePOV",
+              "JacquieEtMichelTV",
+              "JapanHDV",
+              "Jay's POV",
+              "Jesse Loads Monster Facials",
+              "JOI Babes",
+              "JulesJordan",
+              "KarupsHA",
+              "KarupsOW",
+              "KarupsPC",
+              "Lady Lyne",
+              "Lady Voyeurs",
+              "LANewGirl",
+              "Lara's Playground",
+              "Legal Porno",
+              "Lesbian Summer",
+              "Let's Post It",
+              "LittleCaprice-Dreams",
+              "Love Her Feet",
+              "Lubed",
+              "Lustery",
+              "ManyVids",
+              "Mature 4K",
+              "Mature NL",
+              "MetArtX",
+              "MILF AF",
+              "MILFY",
+              "MissaX",
+              "Mom Drips",
+              "Mom is Horny",
+              "Mom Wants Creampie",
+              "Mom Wants To Breed",
+              "Mommy's Boy",
+              "Mommy's Girl",
+              "Moms Teach Sex",
+              "Monsters Of Cock",
+              "More POV",
+              "Mr Lucky POV",
+              "Mucha Sexo",
+              "My Dirty Maid",
+              "My Family Pies",
+              "My First Sex Teacher",
+              "My Friend's Hot Mom",
+              "My Life In Miami",
+              "MYLF Seeker",
+              "MyPervyFamily",
+              "Naughty Athletics",
+              "Naughty Office",
+              "Nebraska Coeds",
+              "Net Girl",
+              "NetVideoGirls",
+              "New Sensations",
+              "NF Busty",
+              "NickMarxx",
+              "Nookies Originals",
+              "Nubile Films",
+              "Nympho",
+              "OfficePOV",
+              "Only Teen Blowjobs",
+              "OnlyFans",
+              "OnlyTarts",
+              "Oops Family",
+              "Pascals Sub Sluts",
+              "Passion HD",
+              "PegasProductions",
+              "PenthouseGold",
+              "Perfect 18",
+              "Perv Mom",
+              "Perv Therapy",
+              "Petite POV",
+              "Petite18",
+              "PissVids",
+              "Playboy Plus",
+              "PlumperPass",
+              "Porn Dude Casting",
+              "Porn Fidelity",
+              "Porn Force",
+              "Porn Mega Load",
+              "Porn World",
+              "PornBox",
+              "PornHub",
+              "PornPlus",
+              "Pornstar Wife",
+              "POV Masters",
+              "POV Perv",
+              "POVD",
+              "primemature",
+              "Private",
+              "Private Society",
+              "PublicAgent",
+              "Pure CFNM",
+              "Pure Taboo",
+              "PurgatoryX",
+              "Pussy Patrol",
+              "PutaLocura",
+              "Reality Junkies",
+              "Ricky's Room",
+              "RK Prime",
+              "RoccoSiffredi",
+              "S3xus",
+              "Salsa XXX",
+              "See Him Fuck",
+              "Sex and Submission",
+              "SexArt",
+              "SexMex",
+              "SexWithMuslims",
+              "Shady Spa",
+              "Shame 4K",
+              "She Seduced Me",
+              "She's Breeding Material",
+              "Shoplyfter",
+              "ShowerX",
+              "Sin DeLuxe",
+              "Sinful XXX",
+              "Sis Loves Me",
+              "Sis Swap",
+              "SofieMarieXXX",
+              "Spank Monster",
+              "Spizoo",
+              "Step Siblings",
+              "Step Siblings Caught",
+              "Strap Lez",
+              "Stunning18",
+              "Swallowed",
+              "Sweet FemDom",
+              "Sweet Sinner",
+              "Sweetheart Video",
+              "Taboo Heat",
+              "TeamSkeetSelects",
+              "Teen From Bohemia",
+              "TeenFidelity",
+              "Thai Girls Wild",
+              "The Life Erotic",
+              "The White Boxxx",
+              "Throated",
+              "Thundercock",
+              "Tiny 4K",
+              "Tonight's Girlfriend",
+              "Touch My Wife",
+              "Transfixed",
+              "TripForFuck",
+              "TrueAmateurs",
+              "Tushy",
+              "Tushy Raw",
+              "Vicky at Home",
+              "VIPissy",
+              "Viv Thomas",
+              "Vixen",
+              "WankItNow",
+              "Watch 4 Beauty",
+              "Wet and Pissy",
+              "Wet and Puffy",
+              "Whipped Ass",
+              "Wicked",
+              "Wifey",
+              "Wifey's World",
+              "WildOnCam",
+              "Will Tile XXX",
+              "WoodmanCastingX",
+              "Wow Girls"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pr_studio",
+        "name": "PornRips - Studio",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "genre",
+            "options": [
+              "All",
+              "MILF",
+              "Anal",
+              "Teen",
+              "Lesbian",
+              "Threesome",
+              "Big Tits",
+              "Creampie",
+              "Interracial",
+              "POV",
+              "Blowjob",
+              "Asian",
+              "Latina",
+              "Mature",
+              "Gangbang",
+              "Double Penetration",
+              "Hardcore",
+              "Big Ass",
+              "Ebony",
+              "Public",
+              "Cosplay",
+              "BDSM",
+              "Rough Sex",
+              "Squirting",
+              "Massage",
+              "Facial",
+              "Orgy",
+              "Bukkake",
+              "Feet",
+              "Redhead",
+              "Blonde",
+              "Petite",
+              "BBW",
+              "Tattoo",
+              "Stepfamily",
+              "Cuckold",
+              "Voyeur",
+              "Handjob",
+              "Deepthroat",
+              "Fisting",
+              "Pissing",
+              "VR"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pr_tag",
+        "name": "PornRips - Tag",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "tpdb_new",
+        "name": "ThePornDB - Recent (all studios)",
+        "type": "Porn"
+      }
+    ]
+  },
+  {
+    "id": "com.stremio.tpbporn.g3",
+    "name": "TPB 4K Porn (3/3)",
+    "version": "1.9.483",
+    "description": "The ultimate porn paradise for Stremio and Nuvio: P2P torrents from 12+ indexers, 75+ tube sites, Stripchat and Chaturbate live cams, megapacks, and Usenet search, in 4K, HD, and VR. Browse Straight, Lesbian, Gay, Trans, Asian, Hentai, Indian, and more, with TPDB, StashDB, JavStash, and MAL-Hentai metadata, AI titles, and custom tag categories. Streams via 15 debrid providers with P2P fallback and an optional MediaFlow proxy. Sign in to sync favourites. Install with zero configuration or tune every source in 131 languages. Join the Discord to request sites, megapacks, and features. Always free and self-hostable.",
+    "logo": "https://tpb-adult-addon.click/icon.svg",
+    "manifestUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsicGlyYXRlYmF5Iiwic3VrZWJlaSIsInBqYXYiLCJtYW5rbyIsInQ2NnkiLCI5OHRhbmciLCJzdHJpcGNoYXQiLCJjaGF0dXJiYXRlIiwibWVnYXBhY2tzIiwiY3VyYXRlZHgiXSwiZW5hYmxlZENhdGFsb2dzIjpbImN1cmF0ZWQiLCJ4eHhfZmhkIiwieHh4IiwieHh4X3RhZyJdLCJkaXNhYmxlZENhdGFsb2dzIjpbInNjX2d1eXMiLCJzY190cmFucyIsInNjX3VzYSIsInNjX3NvdXRoX2FtZXJpY2EiLCJzY19ldXJvcGUiLCJzY19hc2lhIiwic2NfaW5kaWEiLCJzY19vY2VhbmlhIiwiY2JfZ3V5cyIsImNiX3RyYW5zIiwiY2Jfbm9ydGhfYW1lcmljYSIsImNiX3NvdXRoX2FtZXJpY2EiLCJjYl9hc2lhIiwiY2JfZXVyb19ydXNzaWEiLCJjYl9vdGhlciJdLCJ0cGRiQ2F0ZWdvcmllcyI6W10sInN0YXNoZGJDYXRlZ29yaWVzIjpbXSwiZ3JvdXAiOjMsImdyb3VwVG90YWwiOjN9/manifest.json",
+    "baseUrl": "https://tpb-adult-addon.click/eyJtYXhSZXN1bHRzIjoyMCwibWluU2VlZGVycyI6MywicHJld2FybURlYnJpZCI6ZmFsc2UsImFpVGl0bGVzIjp0cnVlLCJzZXBhcmF0ZUNhdGVnb3JpZXMiOnRydWUsIm1lZGlhRmxvd1Byb3h5VXJsIjoiIiwibWVkaWFGbG93QXBpUGFzc3dvcmQiOiIiLCJhZFJlZGlyZWN0b3JVcmwiOiIiLCJqYWNrZXR0VXJsIjoiIiwiemlsZWFuVXJsIjoiIiwidXNlbmV0TW9kZSI6InRvcmJveCIsInVzZW5ldEluZGV4ZXIiOiJuemJnZWVrIiwidXNlbmV0RG93bmxvYWRlclVybCI6IiIsInVzZW5ldFdlYmRhdlVybCI6IiIsInNvdXJjZXMiOlsicGlyYXRlYmF5Iiwic3VrZWJlaSIsInBqYXYiLCJtYW5rbyIsInQ2NnkiLCI5OHRhbmciLCJzdHJpcGNoYXQiLCJjaGF0dXJiYXRlIiwibWVnYXBhY2tzIiwiY3VyYXRlZHgiXSwiZW5hYmxlZENhdGFsb2dzIjpbImN1cmF0ZWQiLCJ4eHhfZmhkIiwieHh4IiwieHh4X3RhZyJdLCJkaXNhYmxlZENhdGFsb2dzIjpbInNjX2d1eXMiLCJzY190cmFucyIsInNjX3VzYSIsInNjX3NvdXRoX2FtZXJpY2EiLCJzY19ldXJvcGUiLCJzY19hc2lhIiwic2NfaW5kaWEiLCJzY19vY2VhbmlhIiwiY2JfZ3V5cyIsImNiX3RyYW5zIiwiY2Jfbm9ydGhfYW1lcmljYSIsImNiX3NvdXRoX2FtZXJpY2EiLCJjYl9hc2lhIiwiY2JfZXVyb19ydXNzaWEiLCJjYl9vdGhlciJdLCJ0cGRiQ2F0ZWdvcmllcyI6W10sInN0YXNoZGJDYXRlZ29yaWVzIjpbXSwiZ3JvdXAiOjMsImdyb3VwVG90YWwiOjN9",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta"
+    ],
+    "types": [
+      "Porn",
+      "Asian",
+      "series",
+      "Live",
+      "MegaPacks",
+      "Curated Encodes"
+    ],
+    "catalogs": [
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "xxx_recent",
+        "name": "XXX 4K - Recent",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "xxx_top",
+        "name": "XXX 4K - Top",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "xxx_fhd_recent",
+        "name": "XXX 1080p - Recent",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "xxx_fhd_top",
+        "name": "XXX 1080p - Top",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "98tang_chinese",
+        "name": "98T · Chinese",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "98tang_recent",
+        "name": "98T · Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "cb_couples",
+        "name": "Chaturbate - Couples",
+        "type": "Live"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "cb_girls",
+        "name": "Chaturbate - Girls",
+        "type": "Live"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "curated_recent",
+        "name": "Curated 4K - Recent",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "curated_top",
+        "name": "Curated 4K - Top",
+        "type": "Porn"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "curatedx_all",
+        "name": "Curated Encodes - All",
+        "type": "Curated Encodes"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "curatedx_search",
+        "name": "Curated Encodes - Search",
+        "type": "Curated Encodes"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "manko_recent",
+        "name": "Manko - Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "manko_top",
+        "name": "Manko - Top",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "megapacks_all",
+        "name": "MegaPacks - All",
+        "type": "MegaPacks"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "megapacks_search",
+        "name": "MegaPacks - Search",
+        "type": "MegaPacks"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pjav_recent",
+        "name": "ProjectJav - Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "pjav_top",
+        "name": "ProjectJav - Top",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "sc_couples",
+        "name": "Stripchat - Couples",
+        "type": "Live"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "sc_girls",
+        "name": "Stripchat - Girls",
+        "type": "Live"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "sukebei_recent",
+        "name": "Sukebei - Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "sukebei_top",
+        "name": "Sukebei - Top",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "t66y_recent",
+        "name": "T66Y - Recent",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "name": "search"
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "t66y_top",
+        "name": "T66Y - Top",
+        "type": "Asian"
+      },
+      {
+        "extra": [
+          {
+            "isRequired": true,
+            "name": "genre",
+            "options": [
+              "All"
+            ]
+          },
+          {
+            "name": "skip"
+          }
+        ],
+        "id": "xxx_tag",
+        "name": "XXX - Tag",
+        "type": "Porn"
+      }
+    ]
+  },
+  {
+    "id": "com.pinkstream.feed.custom_xxxclub_mwpdd18y",
+    "name": "xxxclub",
+    "version": "1.0.0",
+    "description": "Custom feed: https://xxxclub.to/feed/MG.xml",
+    "logo": "",
+    "manifestUrl": "http://127.0.0.1:3333/custom-addon/custom_xxxclub_mwpdd18y/manifest.json",
+    "baseUrl": "http://127.0.0.1:3333/custom-addon/custom_xxxclub_mwpdd18y",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "movie"
+    ],
+    "catalogs": [
+      {
+        "type": "movie",
+        "id": "feed",
+        "name": "xxxclub",
+        "extra": [
+          {
+            "name": "search"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.pinkstream.feed.custom_xxxclub_4k_mwpe08zg",
+    "name": "xxxclub 4k",
+    "version": "1.0.0",
+    "description": "Custom feed: https://xxxclub.to/feed/2160p.UHD.4K.xml",
+    "logo": "",
+    "manifestUrl": "http://127.0.0.1:3333/custom-addon/custom_xxxclub_4k_mwpe08zg/manifest.json",
+    "baseUrl": "http://127.0.0.1:3333/custom-addon/custom_xxxclub_4k_mwpe08zg",
+    "enabled": true,
+    "resources": [
+      "catalog",
+      "meta",
+      "stream"
+    ],
+    "types": [
+      "channel"
+    ],
+    "catalogs": [
+      {
+        "type": "channel",
+        "id": "feed",
+        "name": "xxxclub 4k",
+        "extra": [
+          {
+            "name": "search"
+          }
+        ]
+      }
+    ]
+  }
+]
